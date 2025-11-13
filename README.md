@@ -3,8 +3,6 @@
 [![Paper](https://img.shields.io/badge/Paper-EMNLP%202025-blue)](https://aclanthology.org/2025.findings-emnlp.713/)
 [![PDF](https://img.shields.io/badge/PDF-Download-red)](https://aclanthology.org/2025.findings-emnlp.713.pdf)
 
-[EMNLP2025 Findings] Yang Wu, Raha Moraffah, Rujing Yao, Jinhong Yu, Zhimin Tao, Xiaozhong Liu
-
 **Official implementation of "Active Domain Knowledge Acquisition with 100-Dollar Budget: Enhancing LLMs via Cost-Efficient, Expert-Involved Interaction in Sensitive Domains"**
 
 *Yang Wu, Raha Moraffah, Rujing Yao, Jinhong Yu, Zhimin Tao, Xiaozhong Liu*
